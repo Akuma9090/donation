@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DonorBridge — Curated Sustainable Style</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="homepage">
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo"><strong>SmileFund</strong></div>
+        <nav><strong><a href="index.html">Home</a>
+            <a href="collection.php">Collection</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+          <a href="login.html" class="login-link">Login</a>
+        </strong>
+            
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+    <div class="hero-content fade-slide">
+        <h1>“Help Change Lives, One Donation at a Time.”</h1>
+        <p>“Your generous donations support those in need—making a difference in communities around the world.”</p>
+        <a href="collection.php" class="btn">Explore Donated items</a>
+
+    </div>
+</section>
+
+
+    <!-- Gallery Section -->
+    <section class="gallery">
+        <div class="gallery-item">
+            <img src="image/hero1.jpg" alt="Thrift Item">
+        </div>
+        <div class="gallery-item">
+            <img src="image/hero2.jpg" alt="Thrift Item">
+        </div>
+        <div class="gallery-item">
+            <img src="image/hero3.jpg" alt="Thrift Item">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <h2>Why Thrifting?</h2>
+        <p>
+            Every piece tells a story. We bring you timeless thrift finds
+            with quality, character, and sustainability at heart.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 Thrifted. Designed with purpose.</p>
+    </footer>
+
+</body>
+</html>
+<script>
+if(document.body.classList.contains('homepage')) {
+    const hero = document.querySelector('.hero');
+    const images = [
+        'images/hero1.jpg',
+        'images/hero2.jpg',
+        'images/hero3.jpg'
+    ];
+    let current = 0;
+
+    function switchHero() {
+        current = (current + 1) % images.length;
+        hero.style.backgroundImage = `linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.7)), url('${images[current]}')`;
+    }
+
+    setInterval(switchHero, 6000); // change every 6 seconds
+}
+</script>
+

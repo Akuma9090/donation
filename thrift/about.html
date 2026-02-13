@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About — Thriftify</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+    <div class="logo"><strong>SmileFund</strong></div>
+
+    <nav>
+        <a href="index.html"><strong>Home</strong></a>
+        <a href="collection.php"><strong>Collection</strong></a>
+        <a href="about.html"><strong>About</strong></a>
+        <a href="contact.html"><strong>Contact</strong></a>
+         <a href="login.html" class="login-link">Login</a>
+    </nav>
+</header>
+
+
+<section class="about-page">
+    <h1 class="fade-slide">Our Philosophy</h1>
+    <p class="fade-slide delay1">
+       “At SmileFund, we believe in the power of compassion and collective action. Our mission is to bring people together to support individuals and communities in need, making a positive impact one donation at a time.”
+    </p>
+
+    <div class="about-stats">
+        <div class="stat fade-slide delay2">
+            <img src="image/icon1.jpg" alt="Pieces Icon">
+            <h2>500+</h2>
+            <span>Curated Pieces</span>
+        </div>
+        <div class="stat fade-slide delay3">
+            <img src="image/icon2.jpg" alt="Sustainable Icon">
+            <h2>100%</h2>
+            <span>Sustainable Focus</span>
+        </div>
+        <div class="stat fade-slide delay4">
+            <img src="image/icon3.jpg" alt="Since Icon">
+            <h2>2026</h2>
+            <span>Since</span>
+        </div>
+    </div>
+</section>
+
+
+
+<footer class="footer">
+    <p>© 2026 Thriftify</p>
+</footer>
+<script>
+const fadeElements = document.querySelectorAll('.fade-slide');
+
+function showFadeElements() {
+    const triggerBottom = window.innerHeight * 0.85;
+
+    fadeElements.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+
+        if(top < triggerBottom) {
+            el.classList.add('show');
+        }
+    });
+}
+
+window.addEventListener('scroll', showFadeElements);
+window.addEventListener('load', showFadeElements);
+</script>
+
+</body>
+</html>

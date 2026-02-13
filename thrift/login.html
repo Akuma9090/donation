@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - SmileFund</title>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f3f4f6;  /* Light grey background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            padding: 20px;
+        }
+
+        /* Centered Container */
+        .login-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            height: 100%;
+        }
+
+        .login-form {
+            background-color: #fff;  /* White background for the form */
+            padding: 40px 30px;
+            border-radius: 10px;  /* Rounded corners */
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);  /* Soft shadow */
+            width: 100%;
+            max-width: 400px;  /* Max width for the form */
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            font-weight: 600;
+            color: #333;  /* Dark grey text */
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;  /* Space between form elements */
+        }
+
+        label {
+            font-size: 16px;
+            font-weight: 500;
+            color: #555;  /* Slightly lighter text for labels */
+            text-align: left;
+            margin-bottom: 5px;
+        }
+
+        input[type="text"],
+        input[type="password"],
+        select {
+            padding: 12px 15px;
+            font-size: 16px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+            margin-bottom: 20px;  /* Space between fields */
+            transition: border-color 0.3s ease;
+        }
+
+        input[type="text"]:focus,
+        input[type="password"]:focus,
+        select:focus {
+            border-color: #4CAF50;  /* Green border on focus */
+            outline: none;
+        }
+
+        input[type="submit"] {
+            padding: 12px 20px;
+            background-color: #4CAF50;  /* Green background */
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #45a049;  /* Slightly darker green on hover */
+        }
+
+        input[type="submit"]:active {
+            background-color: #3e8e41;  /* Even darker green when clicked */
+        }
+
+        /* Responsive Design for Small Screens */
+        @media (max-width: 480px) {
+            .login-form {
+                padding: 30px 20px;
+                width: 100%;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="login-form">
+            <h2>Login to SmileFund</h2>
+            <form action="login.php" method="POST" id="loginForm">
+                <!-- Role Selection -->
+                <label for="role">Select your role:</label>
+                <select id="role" name="role" required>
+                    <option value="donor">Donor</option>
+                    <option value="receiver">Receiver</option>
+                </select>
+
+                <!-- Username Field -->
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" required placeholder="Enter your username">
+
+                <!-- Password Field -->
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required placeholder="Enter your password">
+
+                <input type="submit" value="Login">
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
